@@ -36,3 +36,28 @@ URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/j_spring_security_logout`
 响应：无
 
 此操作后对应的 Cookies/Session 即失去登录态。
+
+## 考试数据获取
+
+### 考试清单获取(相当于和网页查询一致)
+
+URL Root：/student/listprojectwithlinkhtmldata.html
+
+请求方法：GET
+
+传递参数：uid - 对应考号
+
+URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/student/listprojectwithlinkhtmldata.html?uid=用户名`
+
+响应：形如下列格式的考试 id 数据，通常情况下一次响应会包含多个考试
+
+```
+<li class="jstree-closed" id="666" itemprop="project">
+                <!--
+                <a href="getexamgrademultitotalofuser.html?projectid=666&uid=用户名">我是一个考试(已完成)</a>
+                -->
+                我是一个考试(已完成)
+</li>
+```
+
+此操作可取得当前可见的所有考试(和网页端查询结果无异)。
