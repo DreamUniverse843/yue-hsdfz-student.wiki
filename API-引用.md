@@ -14,7 +14,7 @@ URL Root: /j_spring_security_check
  - j_password - 对应密码(明文)
  - submit=%E7%99%BB%E3%80%80%E3%80%80%E5%BD%95 - 提交固定后缀
 
-URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/j_spring_security_check?j_username=用户名&j_password=密码 &submit=%E7%99%BB%E3%80%80%E3%80%80%E5%BD%95`
+URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/j_spring_security_check?j_username=用户名&j_password=密码&submit=%E7%99%BB%E3%80%80%E3%80%80%E5%BD%95`
 
 响应：
 
@@ -30,6 +30,8 @@ URL Root：/j_spring_security_logout
 请求方法：GET
 
 传递参数：无
+
+URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/j_spring_security_logout`
 
 响应：无
 
