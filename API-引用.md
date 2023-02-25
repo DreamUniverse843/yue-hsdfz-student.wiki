@@ -22,3 +22,15 @@ URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/j_spring_security_check?j_us
  - 如果无误，则无错误提示并转入 /student/index.html。
 
 特别提示：如果需要保持登录态需要存储 Cookies（建议使用 requests 库自带的 session 对象进行保持）
+
+### 退出登录
+
+URL Root：/j_spring_security_logout
+
+请求方法：GET
+
+传递参数：无
+
+响应：无
+
+此操作后对应的 Cookies/Session 即失去登录态。
