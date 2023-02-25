@@ -20,3 +20,5 @@ URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/j_spring_security_check?j_us
 
  - 用户名或者密码有误时，在响应体 text 内返回 “用户名或密码错误！”。
  - 如果无误，则无错误提示并转入 /student/index.html。
+
+特别提示：如果需要保持登录态需要存储 Cookies（建议使用 requests 库自带的 session 对象进行保持）
