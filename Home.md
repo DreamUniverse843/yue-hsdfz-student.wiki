@@ -4,4 +4,4 @@ Welcome to the yue-hsdfz-student wiki!
 
 所使用的 API 均为前端页面元素审查与网络嗅探所执行的合法请求，所使用的均为学生权限，不涉及权限提升。
 
-具体的 API 列表请访问对应的 Wiki 页面。
+具体的 API 列表请访问“API 引用”一节。
