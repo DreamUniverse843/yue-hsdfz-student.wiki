@@ -61,3 +61,21 @@ URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/student/listprojectwithlinkh
 ```
 
 此操作可取得当前可见的所有考试(和网页端查询结果无异)。
+
+### 考试学科获取(网页端无显示时使用此方法直查)
+
+URL Root：/student/listvalidsubjecthtmldata.html
+
+请求方法：GET
+
+传递参数：pid - 对应考试编号
+
+URL 构建示例：https://yue.hsdfz.com.cn/oaklet/student/listvalidsubjecthtmldata.html?pid=666
+
+响应：形如下列格式的考试学科数据，通常一次考试会包含多个学科
+
+```
+<li class="jstree-closed" itemid="14" itemprop="subject" itemref="108">语文</li>
+```
+
+此操作可取得对应考试编号相关的考试科目，且可以无视 `/student/listprojectwithlinkhtmldata.html` 无法获取考试数据的情况。
