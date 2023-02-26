@@ -70,7 +70,7 @@ URL Root：/student/listvalidsubjecthtmldata.html
 
 传递参数：pid - 对应考试编号
 
-URL 构建示例：https://yue.hsdfz.com.cn/oaklet/student/listvalidsubjecthtmldata.html?pid=666
+URL 构建示例：`https://yue.hsdfz.com.cn/oaklet/student/listvalidsubjecthtmldata.html?pid=666`
 
 响应：形如下列格式的考试学科数据，通常一次考试会包含多个学科
 
